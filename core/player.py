@@ -1,5 +1,6 @@
 import core.entity
 import random
+import game
 
 class Player(core.entity.Entity):
     profession_opts = ["warrior", "healing"]
@@ -15,7 +16,8 @@ class Player(core.entity.Entity):
         print(f"player name: {self.name}")
 
     def attack(self):
-        pass
+        attacking_dice_speed = random.randint(1, 20) + self.speed
+        return attacking_dice_speed
 
     def set_hp(self):
         if self.profession == "healing":

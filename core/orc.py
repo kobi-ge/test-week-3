@@ -16,5 +16,5 @@ class Orc(core.entity.Entity):
         print(f"the {self.type} {self.name} is angry")
 
     def attack(self):
-        pass
-
+        attacking_dice_speed = random.randint(1, 20) + self.speed
+        return attacking_dice_speed

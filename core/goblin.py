@@ -16,6 +16,8 @@ class Goblin(core.entity.Entity):
         print(f"the angry {self.type} {self.name}")
 
     def attack(self):
-        pass
+        attacking_dice_speed = random.randint(1, 20) + self.speed
+        return attacking_dice_speed
+
 
 

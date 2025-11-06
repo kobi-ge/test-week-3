@@ -45,7 +45,7 @@ class Game:
 
             flag = True
             while flag:
-                attacking_dice_speed = self.roll_dice(20) + first.speed
+                attacking_dice_speed = first.attack()
                 if attacking_dice_speed > second.armor_rating:
                     print("hit")
                     damage = self.roll_dice(6) + first.power
