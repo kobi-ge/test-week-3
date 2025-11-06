@@ -1,10 +1,11 @@
-import entity, random
+import core.entity
+import random
 
-class Orc(entity.Entity):
+class Orc(core.entity.Entity):
     weapon_opts = ["knife", "sword", "axe"]
     def __init__(self, name: str):
-        super().__init__()
-        self.name = name
+        super().__init__(name)
+        self.hp = 50
         self.type = "orc"
         self.speed = random.randint(0, 5)
         self.power = random.randint(10, 15)
@@ -16,5 +17,4 @@ class Orc(entity.Entity):
 
     def attack(self):
         pass
-
 
